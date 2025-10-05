@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Domain Investor - Premium Domain Collection</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav__logo">
+                    <h2>Domain Investor</h2>
+                </div>
+                <ul class="nav__menu">
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#domains">My Domains</a></li>
+                    <li><a href="#process">How to Buy</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="btn btn--primary" onclick="document.getElementById('chat-toggle').click()">Start Negotiation</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__personal">
+                    <div class="personal-photo">
+                        <div class="photo-placeholder">DI</div>
+                    </div>
+                    <div class="personal-intro">
+                        <h1 class="hero__title">Premium Domain Collection</h1>
+                        <p class="hero__subtitle">12+ years of experience curating exceptional domains with strong commercial potential</p>
+                        <p class="hero__credentials">150+ domains sold • Tech, Business & Short Domain Specialist</p>
+                    </div>
+                </div>
+
+                <div class="hero__search">
+                    <div class="search-bar">
+                        <input type="text" id="domain-search" placeholder="Search my collection..." class="search-input" />
+                        <button class="btn btn--primary search-btn">Search</button>
+                    </div>
+                </div>
+
+                <div class="hero__stats">
+                    <div class="stat">
+                        <h3>12+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat">
+                        <h3>150+</h3>
+                        <p>Domains Sold</p>
+                    </div>
+                    <div class="stat">
+                        <h3>$2.5M+</h3>
+                        <p>Total Sales</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Experienced domain investor with a track record of successful sales</p>
+            </div>
+            
+            <div class="about__content">
+                <div class="about__story">
+                    <h3>My Domain Investment Journey</h3>
+                    <p>With over 12 years in the domain investment industry, I've developed an eye for identifying premium domains with strong commercial potential. I specialize in technology, business, and short domains that offer exceptional branding opportunities.</p>
+                    
+                    <p>Every domain in my collection is carefully selected based on factors like brandability, search volume, commercial appeal, and market trends. I've completed over 150 successful domain transactions, helping businesses find their perfect online identity.</p>
+                    
+                    <div class="specialties">
+                        <h4>My Specialties:</h4>
+                        <ul>
+                            <li>Technology & SaaS domains</li>
+                            <li>Business & finance names</li>
+                            <li>Short & memorable domains</li>
+                            <li>Emerging industry sectors</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="testimonials">
+                    <h3>What Buyers Say</h3>
+                    <div class="testimonial">
+                        <p>"Professional and smooth transaction. Great communication throughout the process."</p>
+                        <cite>- Tech Startup CEO</cite>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Found exactly what I was looking for. Fair pricing and expert guidance."</p>
+                        <cite>- Marketing Agency Owner</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Domains Section -->
+    <section id="domains" class="domains">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Domain Collection</h2>
+                <p>Carefully curated premium domains with strong commercial potential</p>
+            </div>
+
+            <div class="filters">
+                <div class="filter-group">
+                    <label>Category:</label>
+                    <select id="category-filter">
+                        <option value="">All Categories</option>
+                        <option value="Technology">Technology</option>
+                        <option value="Business">Business</option>
+                        <option value="Finance">Finance</option>
+                        <option value="Environment">Environment</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label>Extension:</label>
+                    <select id="extension-filter">
+                        <option value="">All Extensions</option>
+                        <option value="com">.com</option>
+                        <option value="org">.org</option>
+                        <option value="net">.net</option>
+                        <option value="io">.io</option>
+                        <option value="ai">.ai</option>
+                        <option value="eco">.eco</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label>Price Range:</label>
+                    <select id="price-filter">
+                        <option value="">All Prices</option>
+                        <option value="0-15000">Under $15,000</option>
+                        <option value="15000-30000">$15,000 - $30,000</option>
+                        <option value="30000-50000">$30,000 - $50,000</option>
+                        <option value="50000+">$50,000+</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="domains-grid" class="domains-grid">
+                <!-- Domains will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Domain Value Comparison Table Section -->
+    <section id="domain-comparison" class="domain-comparison" style="margin: 4rem 0;">
+      <div class="container">
+        <h2>Domain Value Comparison</h2>
+        <p>See how my domain prices stand against recent sales and market estimates</p>
+        <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+          <thead>
+            <tr style="background-color: #1e40af; color: white; text-align: left;">
+              <th style="padding: 1rem; border: 1px solid #ddd;">Domain Name</th>
+              <th style="padding: 1rem; border: 1px solid #ddd;">Your Price</th>
+              <th style="padding: 1rem; border: 1px solid #ddd;">Recent Sale (Similar)</th>
+              <th style="padding: 1rem; border: 1px solid #ddd;">Market Value Estimate</th>
+              <th style="padding: 1rem; border: 1px solid #ddd;">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid #ddd;">
+              <td style="padding: 1rem; border: 1px solid #ddd;">TechStartup.com</td>
+              <td style="padding: 1rem; border: 1px solid #ddd;">$25,000</td>
+              <td style="padding: 1rem; border: 1px solid #ddd;"><a href="https://www.sedo.com" target="_blank" style="color:#1e40af;">StartupHub.com ($21,000)</a></td>
+              <td style="padding: 1rem; border: 1px solid #ddd;">$24,000–$30,000</td>
+              <td style="padding: 1rem; border: 1px solid #ddd;"><a href="mailto:domains@yourdomain.com" style="color:#1e40af;">Make Offer</a></td>
+            </tr>
+            <tr style="border-bottom: 1px solid #ddd;">
+              <td style="padding: 1rem; border: 1px solid #ddd;">CryptoExchange.io</td>
+              <td style="padding: 1rem; border: 1px solid #ddd;">$45,000</td>
+              <td style="padding: 1rem; border: 1px solid #ddd;"><a href="https://www.flippa.com" target="_blank" style="color:#1e40af;">CryptoBase.io ($41,500)</a></td>
+              <td style="padding: 1rem; border: 1px solid #ddd;">$40,000–$55,000</td>
+              <td style="padding: 1rem; border: 1px solid #ddd;"><a href="mailto:domains@yourdomain.com" style="color:#1e40af;">Buy Now</a></td>
+            </tr>
+            <tr>
+              <td style="padding: 1rem; border: 1px solid #ddd;">AIConsulting.ai</td>
+              <td style="padding: 1rem; border: 1px solid #ddd;">$35,000</td>
+              <td style="padding: 1rem; border: 1px solid #ddd;"><a href="https://sedo.com" target="_blank" style="color:#1e40af;">MLConsulting.ai ($29,000)</a></td>
+              <td style="padding: 1rem; border: 1px solid #ddd;">$32,000–$40,000</td>
+              <td style="padding: 1rem; border: 1px solid #ddd;"><a href="mailto:domains@yourdomain.com" style="color:#1e40af;">Chat</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Domain Investor</h3>
+                    <p>Premium domain collection with 12+ years of experience in the industry.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#domains">My Domains</a></li>
+                        <li><a href="#process">How to Buy</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Domain Sales</li>
+                        <li>Domain Valuation</li>
+                        <li>Portfolio Consultation</li>
+                        <li>Escrow Services</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Domain Investor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript file -->
+    <script src="app.js"></script>
+</body>
+</html>
